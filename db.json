@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "active": "Y",
+      "name": "AUGUSTO",
+      "email": "augusto@inbrasystems.com.br"
+    },
+    {
+      "id": "2",
+      "active": "N",
+      "name": "MARCO AURELIO",
+      "email": "marco@inbrasystems.com.br"
+    },
+    {
+      "id": "07cc",
+      "name": "Inbra",
+      "email": "inbrasystems@inbrasystems.com.br"
+    }
+  ],
+  "clients": [
+    {
+      "id": "1",
+      "active": "Y",
+      "name": "GAC TRANSPORTES LTDA",
+      "cnpj": "01687693000103"
+    }
+  ]
+}
